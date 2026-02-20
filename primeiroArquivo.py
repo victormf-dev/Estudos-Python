@@ -1,4 +1,5 @@
 print("Hello, World!")
 print("Olá Mundo!")
 print("This is my first Python file.")
-
+print('aqui funciona com aspas simples')
+print('oi')
